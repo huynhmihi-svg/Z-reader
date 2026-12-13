@@ -1,0 +1,15 @@
+target/
+*.db
+*.db-wal
+*.db-shm
+*.zip
+*.log
+*.bak
+*.bak-*
+*.obj
+*.pdb
+.DS_Store
+Thumbs.db
+__pycache__/
+z_all.db
+ZExport*/
